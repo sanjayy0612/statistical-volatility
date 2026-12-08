@@ -3,3 +3,9 @@
 .venv/
 __pycache__/
 github-recovery-codes.txt
+.env.*
+!.env.example
+.pytest_cache/
+*.egg-info/
+/data/
+reports/

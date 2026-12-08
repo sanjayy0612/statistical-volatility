@@ -1,0 +1,16 @@
+[
+  {
+    "path": "nse/FAOP56233.pdf",
+    "url": "https://archives.nseindia.com/content/circulars/FAOP56233.pdf",
+    "sha256": "3217a1bc6493c1da203e90f2caa62fd6359145b7d51c2b5508e64b2ea7887657",
+    "description": "Historical lot evidence; July NIFTY 50 and BANKNIFTY 15, not all historical expiries",
+    "retrieved_on": "2026-12-07"
+  },
+  {
+    "path": "rbi/repo_20230608.html",
+    "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=55814",
+    "sha256": "b4079122cb96f3ca0835a2dcca00e272afea9df2423ddad6955bde23279fab10",
+    "description": "Dated policy rate 6.50%; candidate proxy only, not a term-matched risk-free curve",
+    "retrieved_on": "2026-12-07"
+  }
+]

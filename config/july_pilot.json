@@ -1,0 +1,48 @@
+{
+  "scope": "Stage 1 matched-expiry candle feasibility only; no pricing or strategy",
+  "source_spec": "config/free_pilot_sources.json",
+  "sessions": [
+    "2023-07-17",
+    "2023-07-18",
+    "2023-07-19",
+    "2023-07-20",
+    "2023-07-21"
+  ],
+  "expiry": "2023-07-27",
+  "repair_policy": "remove identical copies only; reject every row in conflicting-key groups; preserve all raw input and source-row mapping",
+  "session_clock": {
+    "open": "09:15",
+    "close": "15:30",
+    "timezone": "Asia/Kolkata",
+    "status": "historical standard-hours screen; day existence verified by daily exchange reports; exact intraday halt calendar unverified"
+  },
+  "bar_label_assumption": "start",
+  "availability_lag_seconds_assumption": 1,
+  "snapshot_minutes": 5,
+  "max_bar_end_age_seconds": 60,
+  "spot_distance_screen": 0.02,
+  "lot_size_evidence": {
+    "NIFTY": 50,
+    "BANKNIFTY": 15,
+    "source": "https://archives.nseindia.com/content/circulars/FAOP56233.pdf",
+    "effective_date": "2023-04-28",
+    "expiry_scope": "July 2023 monthly expiry"
+  },
+  "rate_evidence": {
+    "type": "policy_repo_proxy_candidate",
+    "rate_decimal": 0.065,
+    "publication_date": "2023-06-08",
+    "source": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=55814",
+    "use": "evidence only; not a term-matched risk-free curve; no pricing performed"
+  },
+  "qualification_requires": [
+    "historical instrument identity and listing evidence",
+    "verified bar timestamp and availability convention",
+    "calendar and expiry timestamp evidence",
+    "forward feasibility and term-rate mapping",
+    "source permission provenance"
+  ],
+  "primary_30_day_feature_enabled": false,
+  "pricing_enabled": false,
+  "execution_enabled": false
+}

@@ -1,0 +1,26 @@
+# Stage 0/1 only. Relative paths resolve from the repository root (config parent).
+data_dir: data
+report_dir: reports/audit
+max_quote_age_seconds: 60
+max_relative_spread: 0.20  # provisional audit flag, not a tuned trading filter
+snapshot_minutes: 5
+pilot_min_sessions: 5
+seed: 20261207
+research:
+  maturity_days: 30
+  short_expiry_min_days: 2
+  max_abs_log_moneyness: 0.02
+  formation_sessions: 20
+  bucket_min_observations: 15
+  entry_z: 2.0
+  exit_abs_z: 0.25
+  stop_z: 3.5
+  sd_floor: 0.0001
+  max_holding_minutes: 60
+  split: [0.60, 0.20, 0.20]
+  s2_significance: 0.05
+  s2_maxlag: 12  # finite predeclared maximum, not calibrated yet
+execution_enabled: false
+capital: null
+margin_source: null
+fees_source: null

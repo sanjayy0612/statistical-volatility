@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nifty-iv-stat-arb"
+version = "0.1.0"
+description = "Auditable historical intraday options data feasibility"
+requires-python = ">=3.11"
+dependencies = ["pandas==2.3.3", "pyarrow==23.0.0", "PyYAML==6.0.3"]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+research = ["numpy==2.2.6", "scipy==1.15.3", "statsmodels==0.14.6", "matplotlib==3.10.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

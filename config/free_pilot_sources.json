@@ -1,0 +1,46 @@
+{
+  "source": "thetrademarkk/india-index-options-1m",
+  "revision": "0f4800e43e6f96cec0794369d78eb4d3c4211ef5",
+  "license": "CC-BY-NC-4.0 (uploader declaration)",
+  "attribution": "TradeMarkk / thetrademarkk; https://huggingface.co/datasets/thetrademarkk/india-index-options-1m",
+  "scope": "educational noncommercial data feasibility; upstream collection/redistribution authority unverified",
+  "tier": "unverified candle proxy; not canonical accepted data",
+  "files": [
+    {
+      "path": "index/BANKNIFTY.parquet",
+      "sha256": "5b6c03a333494c10fef03c79154ab2b45f38003450cbf25a7dde1c65cecbc541",
+      "bytes": 8673786,
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/0f4800e43e6f96cec0794369d78eb4d3c4211ef5/index/BANKNIFTY.parquet?download=true"
+    },
+    {
+      "path": "index/NIFTY.parquet",
+      "sha256": "613864738250107807354c17c7092986960220ac3062b830c65cc5f9ec16fcf7",
+      "bytes": 8383208,
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/0f4800e43e6f96cec0794369d78eb4d3c4211ef5/index/NIFTY.parquet?download=true"
+    },
+    {
+      "path": "options/BANKNIFTY/2023-06-28.parquet",
+      "sha256": "7968d8d26ecf8ea0c1cc5bca8808e4d8e920ed8268c86735d99f10afcb80fd89",
+      "bytes": 3560476,
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/0f4800e43e6f96cec0794369d78eb4d3c4211ef5/options/BANKNIFTY/2023-06-28.parquet?download=true"
+    },
+    {
+      "path": "options/BANKNIFTY/2023-07-27.parquet",
+      "sha256": "28789a0897cbdaf533fab35f6f3642f8b63f4d4e2a65254be045e2377a801ee1",
+      "bytes": 4269050,
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/0f4800e43e6f96cec0794369d78eb4d3c4211ef5/options/BANKNIFTY/2023-07-27.parquet?download=true"
+    },
+    {
+      "path": "options/NIFTY/2023-06-28.parquet",
+      "sha256": "fddbe04a3816e616d57513225b8723a5d8335858579bef5a6e1f880a834a1310",
+      "bytes": 3527778,
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/0f4800e43e6f96cec0794369d78eb4d3c4211ef5/options/NIFTY/2023-06-28.parquet?download=true"
+    },
+    {
+      "path": "options/NIFTY/2023-07-27.parquet",
+      "sha256": "4d8defcf30495cd5a6d609db8da8f13e6eaa0146209aa598c8d641099a33bb54",
+      "bytes": 4235922,
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/0f4800e43e6f96cec0794369d78eb4d3c4211ef5/options/NIFTY/2023-07-27.parquet?download=true"
+    }
+  ]
+}
