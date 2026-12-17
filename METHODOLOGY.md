@@ -2,8 +2,9 @@
 
 PLAN.md is the primary specification and is preserved unchanged. Stage 0 and 1
 data work is complete to the extent possible with the available sources. Stage 2
-pricing primitives are checked on synthetic inputs only; real IV construction is
-still blocked by Stage 1. The initial repository had no code or data; Python
+pricing primitives are checked synthetically, and a separate matched-expiry
+candle-close proxy was built. Qualified IV construction is still blocked by
+Stage 1. The initial repository had no code or data; Python
 3.13.5 and the scientific packages are available locally. No previous equity
 research was modified.
 
@@ -24,9 +25,9 @@ with the forward held fixed.
 
 The primary feature is common-expiry, forward-ATM, 30-day IV with interpolation
 of total variance w=sigma²T, first in log moneyness and then expiry. The
-interpolation functions are implemented and tested synthetically; no real feature
-table has been built. No extrapolation. A matched-monthly-expiry pilot is
-separately labeled. S1=B-N; S2=B-alpha-beta*N,
+interpolation functions are implemented and tested synthetically. A separate
+matched-expiry candle-close proxy was also built; it is not an accepted real IV
+table or the primary 30-day series. No extrapolation. S1=B-N; S2=B-alpha-beta*N,
 with BANKNIFTY regressed on NIFTY using prior sessions only. Both use sample SD
 and time-of-day buckets. Conventional S2 requires plausible I(1) series and valid
 Engle–Granger evidence; stationary regression is not cointegration.

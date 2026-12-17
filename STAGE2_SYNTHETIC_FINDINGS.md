@@ -1,7 +1,8 @@
 # Stage 2 progress — synthetic pricing components
 
-**The pricing and feature primitives are implemented and checked on synthetic
-inputs. Real IV construction remains blocked by the Stage 1 data gates.**
+**The pricing and feature primitives are checked on synthetic inputs. A later
+matched-expiry candle proxy is documented separately; qualified IV remains
+blocked by the Stage 1 data gates.**
 
 ## Implemented
 
@@ -36,7 +37,9 @@ recorded in `RESULTS.md`.
 ## Stage status
 
 This completes a synthetic component check for part of Stage 2. It does not pass
-the Stage 1 data qualification gate or complete Stage 2. Real pricing, a real
-session chart, `iv_features.parquet`, strategy signals and trade evaluation remain
-disabled. Continue with the unresolved evidence listed in
-`JULY_PILOT_FINDINGS.md` and `ACQUIRE_LOCALLY.md` before empirical IV work.
+the Stage 1 data qualification gate or complete Stage 2. Qualified pricing and
+the canonical `iv_features.parquet` remain disabled. The later proxy table and
+chart are separate, exploratory outputs in `reports/july_iv_proxy_001/`.
+Strategy signals and trade evaluation remain disabled. Continue with the
+unresolved evidence listed in `JULY_PILOT_FINDINGS.md` and `ACQUIRE_LOCALLY.md`
+before empirical research.

@@ -109,4 +109,5 @@ Run `PYTHONPATH=src python3 scripts/build_july_pilot.py --out reports/july_revie
 The fixed config is config/july_pilot.json. This command removes exact copies
 with a ledger, rejects conflicts, checks daily identities/ranges and reports
 backward-only presence under explicit assumptions. It produces candidate data
-only; full qualification and all Stage 2/trading functions remain disabled.
+only. A separate exploratory candle-close IV proxy is described in
+STAGE2_PROXY_FINDINGS.md; it does not qualify the data or enable signals/trading.

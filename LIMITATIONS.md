@@ -13,8 +13,9 @@ The original whole-file diagnosis is retained in FREE_DATA_FINDINGS.md.
 A historical contract master, applicable full session calendar, availability/bar
 conventions and rate history remain unresolved. Matching-expiry futures and
 bid/ask quotes are absent; real put-call parity forward feasibility is untested.
-The sibling data is daily equities and cannot supply IV. Synthetic tests now
-validate the Black-76 pricing, IV inversion, Greek units and variance interpolation
-components only. Real feature construction, signals, execution, costs/margins and
-performance remain unimplemented. No commercial/raw data redistribution rights
-are asserted from a public download or an uploader's license declaration.
+The sibling data is daily equities and cannot supply IV. Synthetic tests validate
+the Black-76 pricing and Greeks; a five-session matched-expiry candle-close IV
+proxy was built under explicit rate, expiry-time, and bar-availability assumptions.
+It is not accepted IV data. Signals, execution, costs/margins and performance
+remain unimplemented. No commercial/raw data redistribution rights are asserted
+from a public download or an uploader's license declaration.

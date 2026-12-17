@@ -1,0 +1,22 @@
+{
+  "scope": "Exploratory matched-expiry IV proxy feasibility only",
+  "input_pilot": "reports/july_pilot_002/",
+  "expiry": "2023-07-27",
+  "expiry_time_assumption_local": "15:30:00",
+  "expiry_timezone": "Asia/Kolkata",
+  "expiry_timestamp_status": "unverified assumption",
+  "maturity_basis": "actual seconds to assumed expiry divided by 365 days",
+  "rate_decimal": 0.065,
+  "rate_basis": "RBI policy repo proxy dated 2023-06-08; not a term-matched risk-free rate",
+  "option_price_basis": "one-minute candle close; not bid/ask mid or synchronized trade evidence",
+  "bar_label_assumption": "bar start",
+  "availability_lag_seconds_assumption": 1,
+  "max_bar_end_age_seconds": 60,
+  "max_abs_log_moneyness": 0.02,
+  "forward_method": "median same-strike call-put parity from near-spot candle closes; dispersion reported",
+  "atm_option_side": "OTM put below parity forward; OTM call above; average valid CE/PE IV at exact ATM",
+  "constant_maturity": false,
+  "execution_enabled": false,
+  "market_performance_claims": false,
+  "source_permission_verified": false
+}
