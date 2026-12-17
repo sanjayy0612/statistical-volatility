@@ -51,11 +51,13 @@ sample under the stated assumptions, not evidence of convergence or a strategy.
 ## Reproduction
 
 ```sh
-PYTHONPATH=src python3 scripts/build_july_iv_proxy.py --out reports/july_iv_proxy_001
+PYTHONPATH=src python3 scripts/build_july_iv_proxy.py --out reports/july_iv_proxy_new
 ```
 
 The generated folder contains `proxy_iv_features.parquet`, CSV summaries, a
 paired proxy spread series, one session chart, and a manifest. The manifest
 labels the output `EXPLORATORY_MATCHED_EXPIRY_CANDLE_PROXY_ONLY`, records the
 input and output hashes, and keeps `stage1_qualified=false` and
-`primary_30_day_feature=false`. The folder is local and ignored by Git.
+`primary_30_day_feature=false`. The verified local run is
+`reports/july_iv_proxy_002/` at Git revision `570b3b9`; generated folders are
+local and ignored by Git.
