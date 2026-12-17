@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "nifty-iv-stat-arb"
 version = "0.1.0"
-description = "Auditable historical intraday options data feasibility"
+description = "Auditable intraday volatility research and data qualification"
 requires-python = ">=3.11"
 dependencies = ["pandas==2.3.3", "pyarrow==23.0.0", "PyYAML==6.0.3"]
 

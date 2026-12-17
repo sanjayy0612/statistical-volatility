@@ -1,9 +1,11 @@
 # Research contract — Stage 0
 
-PLAN.md is the primary specification and is preserved unchanged. Only Stages 0 and
-1 are authorized in this implementation. The initial repository had no code or
-data; Python 3.13.5 and the required scientific packages are available locally.
-No previous equity research was modified.
+PLAN.md is the primary specification and is preserved unchanged. Stage 0 and 1
+data work is complete to the extent possible with the available sources. Stage 2
+pricing primitives are checked on synthetic inputs only; real IV construction is
+still blocked by Stage 1. The initial repository had no code or data; Python
+3.13.5 and the scientific packages are available locally. No previous equity
+research was modified.
 
 ## Frozen intent, not a performance result
 
@@ -14,12 +16,17 @@ uses actual expiry timestamps. Missing evidence means unavailable, never zero IV
 Later pricing uses Black-76: D=exp(-rT), d1=(log(F/K)+sigma²T/2)/(sigma sqrt(T)),
 d2=d1-sigma sqrt(T), C=D(F N(d1)-K N(d2)), P=D(K N(-d2)-F N(-d1)).
 Forward must match the option expiry, using synchronized futures or validated
-put-call parity F=K+(C-P)/D. No zero-carry assumption. IV inversion and Greeks are
-Stage 2 work, not implemented here.
+put-call parity F=K+(C-P)/D. No zero-carry assumption. Black-76 pricing, bounded
+IV inversion, parity aggregation and Greeks are implemented in
+`src/iv_arb/pricing/` and checked with fictional data. Sensitivities use forward
+Delta/Gamma, Vega per decimal IV and per volatility point, and calendar-day Theta
+with the forward held fixed.
 
 The primary feature is common-expiry, forward-ATM, 30-day IV with interpolation
-of total variance w=sigma²T, first in log moneyness and then expiry. No extrapolation.
-A matched-monthly-expiry pilot is separately labeled. S1=B-N; S2=B-alpha-beta*N,
+of total variance w=sigma²T, first in log moneyness and then expiry. The
+interpolation functions are implemented and tested synthetically; no real feature
+table has been built. No extrapolation. A matched-monthly-expiry pilot is
+separately labeled. S1=B-N; S2=B-alpha-beta*N,
 with BANKNIFTY regressed on NIFTY using prior sessions only. Both use sample SD
 and time-of-day buckets. Conventional S2 requires plausible I(1) series and valid
 Engle–Granger evidence; stationary regression is not cointegration.

@@ -10,7 +10,9 @@
 | Stage 1 source audit | duplicated keys and expiry/bracket issues | reports/free_pilot_001/ |
 | DQ01 exact-copy repair | proven identical copies removed reversibly; conflicts rejected | JULY_PILOT_FINDINGS.md |
 | July five-session feasibility | 1,688 daily identity/range groups matched; proxy-only | reports/july_pilot_002/ |
-| E00 pricing pilot | blocked/not started | no matched intraday options inputs |
-| E01–E04 | not started | outside authorized Stage 0/1 scope |
+| Stage 2 pricing primitives | synthetic component checks implemented | STAGE2_SYNTHETIC_FINDINGS.md; `tests/test_pricing.py` |
+| Stage 2 IV features | synthetic variance interpolation checks implemented | STAGE2_SYNTHETIC_FINDINGS.md; `tests/test_constant_maturity.py` |
+| E00 real pricing pilot | blocked/not started | no qualified matched intraday options inputs |
+| E01–E04 | not started | require qualified data and completed prior stages |
 
 No performance-based alternatives, tuned parameters or market experiments exist.

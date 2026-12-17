@@ -1,1 +1,1 @@
-"""Stage 0/1: acquisition and validation only."""
+"""Intraday IV research: data qualification and synthetic Stage 2 primitives."""

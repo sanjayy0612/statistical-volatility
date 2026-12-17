@@ -1,11 +1,13 @@
 # NIFTY / BANKNIFTY intraday IV research
 
-**Stage 0 complete. Free candle files downloaded; Stage 1 qualification blocked.**
-See [JULY_PILOT_FINDINGS.md](JULY_PILOT_FINDINGS.md) for the five-session candle
-pilot, exact-copy repair and remaining gates. Original download findings are in
-[FREE_DATA_FINDINGS.md](FREE_DATA_FINDINGS.md). Raw files remain separate from accepted research inputs.
-No IV series, strategy, trade simulation or market-performance result exists.
-PLAN.md is the primary specification. Only Stages 0 and 1 are implemented.
+**Stage 1 qualification is blocked. Stage 2 pricing components have synthetic
+checks only.** See [JULY_PILOT_FINDINGS.md](JULY_PILOT_FINDINGS.md) for the
+five-session candle pilot and remaining gates, and
+[STAGE2_SYNTHETIC_FINDINGS.md](STAGE2_SYNTHETIC_FINDINGS.md) for implemented
+pricing/feature primitives. Raw files remain separate from accepted research
+inputs. No real IV series, strategy, trade simulation or market-performance
+result exists. PLAN.md is the primary specification. Stage 0/1 acquisition work
+is implemented; Stage 2 currently has synthetic pricing components only.
 
 1. Read [DATA_AUDIT.md](DATA_AUDIT.md) for actual data findings and blockers.
 2. Follow [ACQUIRE_LOCALLY.md](ACQUIRE_LOCALLY.md) to import licensed historical inputs.
